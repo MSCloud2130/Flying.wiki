@@ -1,1 +1,3 @@
-[Video](https://www.youtube.com/watch?v=3WR4bTlga0E)
+[Diagramas](https://github.com/MSCloud2130/Flying/wiki/Diagrams)
+
+[Persistencia](https://github.com/MSCloud2130/Flying/wiki/Persistence)
